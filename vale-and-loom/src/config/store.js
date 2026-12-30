@@ -30,6 +30,11 @@ export const STORE_CONFIG = {
     enabled: true,
     text: 'CodeDevPro',
   },
+
+  // Demo inspection deterrents (right-click & DevTools shortcuts) — set false before handoff
+  demoProtection: {
+    enabled: true,
+  },
 };
 
 /**

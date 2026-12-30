@@ -6,12 +6,14 @@ import ProductGrid from './sections/ProductGrid.jsx';
 import About from './sections/About.jsx';
 import Footer from './components/Footer.jsx';
 import Watermark from './components/Watermark.jsx';
+import DemoProtection from './components/DemoProtection.jsx';
 
 export default function App() {
   const [activeCategory, setActiveCategory] = useState('all');
 
   return (
     <div id="top">
+      <DemoProtection />
       <Watermark />
       <Navbar />
       <main id="main-content">

@@ -26,6 +26,7 @@ Open `src/config/store.js` and edit `STORE_CONFIG`:
 - `currencyCode` / `currencySymbol`: Defaults to `INR` / `₹`
 - `address`, `hours`, `mapUrl`, `socials`: Updated everywhere automatically
 - `watermark`: Set `enabled: false` before final client handoff to remove the diagonal `CodeDevPro` watermark overlay
+- `demoProtection`: Set `enabled: false` before handoff to re-enable right-click and DevTools shortcuts (note: client-side deterrents + build obfuscation add friction, though browsers can never make frontend code 100% uninspectable)
 
 ### 2. Swap Products, Brands, Prices & Photos
 Open `src/data/products.json`:
