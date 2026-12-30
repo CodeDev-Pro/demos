@@ -1,0 +1,227 @@
+.footer {
+  background-color: #1f1b18;
+  color: #f7f4ef;
+  padding-top: clamp(3.5rem, 6vw, 5.5rem);
+  padding-bottom: clamp(1.75rem, 3vw, 2.5rem);
+  scroll-margin-top: 4.5rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2.25rem, 4vw, 3rem);
+  padding-bottom: clamp(3rem, 5vw, 4.5rem);
+  border-bottom: 1px solid rgba(247, 244, 239, 0.14);
+}
+
+.brandCol {
+  max-width: 22rem;
+}
+
+.brand {
+  display: inline-block;
+  font-family: var(--font-serif);
+  font-size: clamp(1.5rem, 1.3rem + 0.6vw, 1.9rem);
+  font-weight: 400;
+  color: #f7f4ef;
+  letter-spacing: -0.01em;
+  margin-bottom: var(--space-2);
+  transition: color var(--duration-fast) var(--ease-editorial);
+}
+
+.brand:hover {
+  color: #c88d6a;
+}
+
+.tagline {
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: var(--tracking-widest);
+  text-transform: uppercase;
+  color: #c88d6a;
+  margin-bottom: var(--space-4);
+}
+
+.brandNote {
+  font-size: var(--text-sm);
+  line-height: var(--leading-relaxed);
+  color: #b8aea2;
+}
+
+.colTitle {
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: var(--tracking-widest);
+  text-transform: uppercase;
+  color: #b8aea2;
+  margin-bottom: var(--space-4);
+}
+
+.linkList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.link {
+  position: relative;
+  display: inline-block;
+  font-size: var(--text-sm);
+  color: #f7f4ef;
+  padding-block: 2px;
+  transition: color var(--duration-fast) var(--ease-editorial);
+}
+
+.link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 1px;
+  background-color: #c88d6a;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform var(--duration-base) var(--ease-editorial);
+}
+
+.link:hover,
+.socialLink:hover .link {
+  color: #c88d6a;
+}
+
+.link:hover::after,
+.socialLink:hover .link::after {
+  transform: scaleX(1);
+}
+
+.address {
+  font-style: normal;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.detailText {
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal);
+  color: #f7f4ef;
+  max-width: 26ch;
+}
+
+.detailMuted {
+  font-size: var(--text-xs);
+  color: #b8aea2;
+  margin-bottom: var(--space-1);
+}
+
+.phoneWrap {
+  margin-top: var(--space-1);
+}
+
+.mapWrap {
+  margin-top: var(--space-2);
+}
+
+.mapLink {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-xs);
+  font-weight: 500;
+  letter-spacing: var(--tracking-widest);
+  text-transform: uppercase;
+  color: #c88d6a;
+  padding-block: var(--space-1);
+  border-bottom: 1px solid rgba(200, 141, 106, 0.45);
+  transition: color var(--duration-fast) var(--ease-editorial),
+    border-color var(--duration-fast) var(--ease-editorial);
+}
+
+.mapLink:hover {
+  color: #f7f4ef;
+  border-bottom-color: #f7f4ef;
+}
+
+.arrow {
+  transition: transform var(--duration-base) var(--ease-editorial);
+}
+
+.mapLink:hover .arrow {
+  transform: translate(2px, -2px);
+}
+
+.socialLink {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  color: #b8aea2;
+  transition: color var(--duration-fast) var(--ease-editorial);
+}
+
+.socialLink:hover {
+  color: #c88d6a;
+}
+
+/* Bottom bar */
+.bottomBar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding-top: var(--space-5);
+  font-size: var(--text-xs);
+  color: #b8aea2;
+}
+
+.copyright,
+.demoNote {
+  color: #b8aea2;
+}
+
+.backToTop {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  align-self: flex-start;
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: var(--tracking-widest);
+  text-transform: uppercase;
+  color: #f7f4ef;
+  transition: color var(--duration-fast) var(--ease-editorial),
+    transform var(--duration-base) var(--ease-editorial);
+}
+
+.backToTop:hover {
+  color: #c88d6a;
+  transform: translateY(-2px);
+}
+
+/* Ensure crisp focus ring visibility on dark espresso surface */
+.footer :focus-visible {
+  outline-color: #c88d6a;
+}
+
+@media (min-width: 640px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .bottomBar {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .backToTop {
+    align-self: auto;
+  }
+}
+
+@media (min-width: 960px) {
+  .grid {
+    grid-template-columns: 1.4fr 0.8fr 1.2fr 0.9fr;
+    gap: clamp(2rem, 4vw, 3.5rem);
+  }
+}

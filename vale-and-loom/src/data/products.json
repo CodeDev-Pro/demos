@@ -1,0 +1,90 @@
+[
+  {
+    "id": "oxford-dress-shirt",
+    "name": "Oxford Cotton Dress Shirt",
+    "brand": "Alder & Co.",
+    "category": "men",
+    "price": 2890,
+    "badge": "New",
+    "image": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=800&h=1000&q=80",
+    "alt": "Three folded woven cotton dress shirts in navy, ivory, and burgundy arranged on a warm oak table",
+    "objectPosition": "center center"
+  },
+  {
+    "id": "tartan-wool-coat",
+    "name": "Tartan Tailored Wool Coat",
+    "brand": "Verbena",
+    "category": "women",
+    "price": 6850,
+    "badge": "New",
+    "image": "https://images.unsplash.com/photo-1485968579580-b6d095142e6e?auto=format&fit=crop&w=800&h=1000&q=80",
+    "alt": "Woman wearing a tailored dark green checked wool coat outdoors",
+    "objectPosition": "center 18%"
+  },
+  {
+    "id": "heritage-wool-overcoat",
+    "name": "Heritage Wool Overcoat",
+    "brand": "Bramwell",
+    "category": "men",
+    "price": 7990,
+    "badge": "Bestseller",
+    "image": "https://images.pexels.com/photos/19481284/pexels-photo-19481284.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "alt": "Man dressed in a charcoal-brown wool overcoat beside classical stone arches",
+    "objectPosition": "center 20%"
+  },
+  {
+    "id": "broderie-midi-dress",
+    "name": "Broderie Cotton Midi Dress",
+    "brand": "Kora Studio",
+    "category": "women",
+    "price": 3490,
+    "badge": null,
+    "image": "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=800&h=1000&q=80",
+    "alt": "Woman standing on outdoor steps wearing a white embroidered off-shoulder cotton dress",
+    "objectPosition": "center 16%"
+  },
+  {
+    "id": "illustrated-tee-twill-set",
+    "name": "Cotton Tee & Olive Shorts Set",
+    "brand": "Petit Vale",
+    "category": "kids",
+    "price": 1590,
+    "badge": "New",
+    "image": "https://images.pexels.com/photos/5693888/pexels-photo-5693888.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "alt": "Flat-lay kids outfit featuring a printed heather grey cotton t-shirt and olive green twill shorts",
+    "objectPosition": "center center"
+  },
+  {
+    "id": "draped-trench-coat",
+    "name": "Draped Sky Wool Trench",
+    "brand": "Saffron Loom",
+    "category": "women",
+    "price": 8490,
+    "badge": "Bestseller",
+    "image": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=800&h=1000&q=80",
+    "alt": "Woman styled in a long pale blue wool trench coat layered with a soft grey scarf",
+    "objectPosition": "center 18%"
+  },
+  {
+    "id": "slim-wool-blazer",
+    "name": "Slim Wool-Blend Blazer",
+    "brand": "Northline",
+    "category": "men",
+    "price": 6490,
+    "badge": null,
+    "image": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&h=1000&q=80",
+    "alt": "Tailored dark navy wool suit blazer buttoned over a crisp white shirt and striped tie",
+    "objectPosition": "center 22%"
+  },
+  {
+    "id": "classic-knit-cardigan-set",
+    "name": "Classic Knit Cardigan Outfit",
+    "brand": "Alder Kids",
+    "category": "kids",
+    "price": 2290,
+    "badge": null,
+    "image": "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=800&h=1000&q=80",
+    "alt": "Young boy smiling in a navy button-up knit cardigan, white collared shirt, and shorts",
+    "objectPosition": "center 12%"
+  }
+]
